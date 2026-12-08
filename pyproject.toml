@@ -1,8 +1,8 @@
 [tool.poetry]
 name = "repl_python3_PeacefulRightMultitasking"
 version = "0.1.0"
-description = ""
-authors = ["Your Name <you@example.com>"]
+description = "Flask hello-world web service used as a Replit Python 3 template"
+authors = ["MeltYouDown <119713606+MeltYouDown@users.noreply.github.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.8"
